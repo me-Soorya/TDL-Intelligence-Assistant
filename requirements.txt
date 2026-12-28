@@ -1,0 +1,5 @@
+# TIA (TDL Intelligence Assistant) — Dependencies
+# Standalone PyMuPDF 1.x avoids pulling in optional layout/ONNX/LLM packages.
+pymupdf>=1.24,<2
+chromadb>=0.5
+rank-bm25>=0.2.2

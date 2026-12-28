@@ -1,0 +1,258 @@
+[
+  {
+    "question_id": "q_01",
+    "query": "What is the difference between a Report and a Form?",
+    "expected_section_ids": ["sec_0018", "sec_0015"],
+    "expected_chunk_ids": ["con_00028", "con_00029", "syn_00001"],
+    "query_type": "conceptual",
+    "notes": "TDL definitions hierarchy: Report uses Form, Form uses Part"
+  },
+  {
+    "question_id": "q_02",
+    "query": "Explain the purpose of a Collection in TDL.",
+    "expected_section_ids": ["sec_0081", "sec_0082"],
+    "expected_chunk_ids": ["con_00251", "con_00252", "con_00260"],
+    "query_type": "conceptual",
+    "notes": "Objects and Collections chapter"
+  },
+  {
+    "question_id": "q_03",
+    "query": "Find the syntax for defining a Field.",
+    "expected_section_ids": ["sec_0018", "sec_0019"],
+    "expected_chunk_ids": ["syn_00001"],
+    "query_type": "syntax",
+    "notes": "TDL definition syntax for [Field : <Name>]"
+  },
+  {
+    "question_id": "q_04",
+    "query": "What does ChildOf do in a Collection?",
+    "expected_section_ids": ["sec_0100"],
+    "expected_chunk_ids": ["syn_00136", "code_00162"],
+    "query_type": "identifier",
+    "notes": "Attribute - Child Of under Collection Capabilities"
+  },
+  {
+    "question_id": "q_05",
+    "query": "Find examples using $$IsEmpty",
+    "expected_section_ids": ["sec_0040", "sec_0143", "sec_0144", "sec_0153"],
+    "expected_chunk_ids": ["code_00059", "code_00248", "code_00254", "code_00282"],
+    "query_type": "exact_symbol",
+    "notes": "Exact TDL built-in function $$IsEmpty"
+  },
+  {
+    "question_id": "q_06",
+    "query": "Explain the Set As attribute.",
+    "expected_section_ids": ["sec_0019"],
+    "expected_chunk_ids": ["syn_00005", "syn_00006", "code_00013"],
+    "query_type": "attribute",
+    "notes": "Field attribute Set As under 4.2 Attributes"
+  },
+  {
+    "question_id": "q_07",
+    "query": "Retrieve the complete Hello TDL program.",
+    "expected_section_ids": ["sec_0016"],
+    "expected_chunk_ids": ["code_00008", "con_00026"],
+    "query_type": "code_example",
+    "notes": "Section 3. 'Hello TDL' Program (First TDL Report)"
+  },
+  {
+    "question_id": "q_08",
+    "query": "Find the syntax for adding a menu item before @@locQuit",
+    "expected_section_ids": ["sec_0040"],
+    "expected_chunk_ids": ["code_00059"],
+    "query_type": "exact_symbol",
+    "notes": "Line Continuation (+) example using @@locQuit"
+  },
+  {
+    "question_id": "q_09",
+    "query": "How do I customise the Gateway of Tally menu using #Menu?",
+    "expected_section_ids": ["sec_0034", "sec_0039", "sec_0016"],
+    "expected_chunk_ids": ["code_00054", "code_00058", "code_00008"],
+    "query_type": "exact_symbol",
+    "notes": "Modifying existing definitions with #Menu"
+  },
+  {
+    "question_id": "q_10",
+    "query": "Find [Collection : My Collection] examples.",
+    "expected_section_ids": ["sec_0100", "sec_0101", "sec_0102"],
+    "expected_chunk_ids": ["code_00162", "code_00164"],
+    "query_type": "exact_syntax",
+    "notes": "Exact TDL bracketed definition [Collection : My Collection]"
+  },
+  {
+    "question_id": "q_11",
+    "query": "How do Part and Line definitions work together in a Form?",
+    "expected_section_ids": ["sec_0015", "sec_0018"],
+    "expected_chunk_ids": ["con_00028", "con_00029"],
+    "query_type": "conceptual",
+    "notes": "Form -> Part -> Line hierarchy"
+  },
+  {
+    "question_id": "q_12",
+    "query": "What is BelongsTo in a Collection?",
+    "expected_section_ids": ["sec_0101"],
+    "expected_chunk_ids": ["con_00307", "code_00164"],
+    "query_type": "identifier",
+    "notes": "Attribute - BelongsTo"
+  },
+  {
+    "question_id": "q_13",
+    "query": "How do I filter objects in a Collection using Filter?",
+    "expected_section_ids": ["sec_0102"],
+    "expected_chunk_ids": ["syn_00139"],
+    "query_type": "attribute",
+    "notes": "Attribute - Filter under Collection Capabilities"
+  },
+  {
+    "question_id": "q_14",
+    "query": "How can I retrieve ledger information from a particular group?",
+    "expected_section_ids": ["sec_0100", "sec_0101", "sec_0081"],
+    "expected_chunk_ids": ["code_00162", "code_00164"],
+    "query_type": "conceptual",
+    "notes": "Semantic query for ChildOf / Sundry Debtors ledger collection"
+  },
+  {
+    "question_id": "q_15",
+    "query": "How are local formulas defined using @?",
+    "expected_section_ids": ["sec_0029", "sec_0030"],
+    "expected_chunk_ids": ["code_00049", "code_00050", "con_00104"],
+    "query_type": "exact_symbol",
+    "notes": "3.1 Defining a Local Formula using @"
+  },
+  {
+    "question_id": "q_16",
+    "query": "How are global formulas defined using @@?",
+    "expected_section_ids": ["sec_0029", "sec_0031"],
+    "expected_chunk_ids": ["code_00052", "con_00108", "con_00109"],
+    "query_type": "exact_symbol",
+    "notes": "3.2 Defining a Global Formula using @@"
+  },
+  {
+    "question_id": "q_17",
+    "query": "How do you reference a Field using # prefix?",
+    "expected_section_ids": ["sec_0033"],
+    "expected_chunk_ids": ["code_00053", "con_00110", "con_00111"],
+    "query_type": "exact_symbol",
+    "notes": "4.1 Referencing a Field using #"
+  },
+  {
+    "question_id": "q_18",
+    "query": "Explain the usage of $ and $$ prefixes in TDL.",
+    "expected_section_ids": ["sec_0036"],
+    "expected_chunk_ids": ["con_00116"],
+    "query_type": "exact_symbol",
+    "notes": "5. The Usage of $ and $$"
+  },
+  {
+    "question_id": "q_19",
+    "query": "How do you write comments in TDL using ;, ;; and /* */?",
+    "expected_section_ids": ["sec_0039"],
+    "expected_chunk_ids": ["code_00058", "con_00121"],
+    "query_type": "syntax",
+    "notes": "6. Commenting a Code using ;, ;; and /**/"
+  },
+  {
+    "question_id": "q_20",
+    "query": "How does line continuation character + work in TDL?",
+    "expected_section_ids": ["sec_0040"],
+    "expected_chunk_ids": ["code_00059", "con_00123"],
+    "query_type": "syntax",
+    "notes": "7. Line Continuation Character (+)"
+  },
+  {
+    "question_id": "q_21",
+    "query": "What is the _ symbol used for in TDL?",
+    "expected_section_ids": ["sec_0041"],
+    "expected_chunk_ids": ["con_00124", "con_00125", "syn_00043"],
+    "query_type": "exact_symbol",
+    "notes": "8. Exposing Methods and Creating Procedures (_)"
+  },
+  {
+    "question_id": "q_22",
+    "query": "How do you reinitialize a definition using *?",
+    "expected_section_ids": ["sec_0042"],
+    "expected_chunk_ids": ["code_00062", "con_00127"],
+    "query_type": "exact_symbol",
+    "notes": "9. Reinitialize Definitions (*)"
+  },
+  {
+    "question_id": "q_23",
+    "query": "How do optional definitions work with !?",
+    "expected_section_ids": ["sec_0043"],
+    "expected_chunk_ids": ["con_00128", "con_00129", "code_00064"],
+    "query_type": "exact_symbol",
+    "notes": "10. Optional Definitions (!)"
+  },
+  {
+    "question_id": "q_24",
+    "query": "How do Local, Add, and Option modifiers work?",
+    "expected_section_ids": ["sec_0020"],
+    "expected_chunk_ids": ["syn_01095", "syn_01097", "code_00032"],
+    "query_type": "conceptual",
+    "notes": "4.3 Modifiers"
+  },
+  {
+    "question_id": "q_25",
+    "query": "How do User Defined Functions work in TDL?",
+    "expected_section_ids": ["sec_0258"],
+    "expected_chunk_ids": ["con_00856", "code_00657"],
+    "query_type": "conceptual",
+    "notes": "User Defined Functions chapter"
+  },
+  {
+    "question_id": "q_26",
+    "query": "What is a User Defined Field (UDF) in Tally.ERP 9?",
+    "expected_section_ids": ["sec_0137", "sec_0138"],
+    "expected_chunk_ids": ["con_00417", "con_00418"],
+    "query_type": "conceptual",
+    "notes": "User Defined Fields / 1. What is UDF?"
+  },
+  {
+    "question_id": "q_27",
+    "query": "Explain Field Level Attribute Validate, Unique, and Notify.",
+    "expected_section_ids": ["sec_0164", "sec_0165", "sec_0166"],
+    "expected_chunk_ids": ["code_00313", "code_00314", "code_00315"],
+    "query_type": "attribute",
+    "notes": "Validation and Controls"
+  },
+  {
+    "question_id": "q_28",
+    "query": "How do Variables work in TDL?",
+    "expected_section_ids": ["sec_0068"],
+    "expected_chunk_ids": ["con_00198", "con_00199"],
+    "query_type": "conceptual",
+    "notes": "Variables, Buttons and Keys -> 1. Variable"
+  },
+  {
+    "question_id": "q_29",
+    "query": "Explain Global Actions and Object Specific Actions in TDL.",
+    "expected_section_ids": ["sec_0118", "sec_0122", "sec_0131"],
+    "expected_chunk_ids": ["con_00353", "con_00368", "con_00408"],
+    "query_type": "conceptual",
+    "notes": "Actions in TDL"
+  },
+  {
+    "question_id": "q_30",
+    "query": "How does $$CollectionFieldByKey function work?",
+    "expected_section_ids": ["sec_0111", "sec_0251"],
+    "expected_chunk_ids": ["code_00183", "con_00333", "code_00519"],
+    "query_type": "identifier",
+    "notes": "Function - $$CollectionFieldByKey"
+  },
+  {
+    "question_id": "q_31",
+    "query": "How do you associate an object at Report, Part, Line, or Field level?",
+    "expected_section_ids": ["sec_0088", "sec_0089", "sec_0090", "sec_0092"],
+    "expected_chunk_ids": ["con_00268", "code_00138", "con_00278", "con_00284"],
+    "query_type": "conceptual",
+    "notes": "3. Object Association"
+  },
+  {
+    "question_id": "q_32",
+    "query": "How do you write remote compliant TDL reports?",
+    "expected_section_ids": ["sec_0181", "sec_0195"],
+    "expected_chunk_ids": ["con_00574", "con_00609", "code_00370"],
+    "query_type": "conceptual",
+    "notes": "Writing Remote Compliant TDL Reports"
+  }
+]

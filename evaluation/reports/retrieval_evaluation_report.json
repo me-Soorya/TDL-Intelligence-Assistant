@@ -1,0 +1,3803 @@
+{
+  "evaluated_at": "2026-12-28T10:31:32.306490+00:00",
+  "question_count": 32,
+  "chunk_eval_question_count": 32,
+  "config": {
+    "vector_top_k": 20,
+    "bm25_top_k": 20,
+    "final_top_k": 10,
+    "rrf_k": 60
+  },
+  "section_level_summary": {
+    "vector": {
+      "recall@5": 0.6328,
+      "recall@10": 0.7161,
+      "precision@5": 0.2,
+      "precision@10": 0.1441,
+      "hit_rate@5": 0.6875,
+      "mrr": 0.6219
+    },
+    "bm25": {
+      "recall@5": 0.7109,
+      "recall@10": 0.75,
+      "precision@5": 0.2292,
+      "precision@10": 0.1911,
+      "hit_rate@5": 0.8438,
+      "mrr": 0.6521
+    },
+    "hybrid": {
+      "recall@5": 0.6875,
+      "recall@10": 0.8229,
+      "precision@5": 0.2063,
+      "precision@10": 0.1768,
+      "hit_rate@5": 0.7812,
+      "mrr": 0.6472
+    }
+  },
+  "chunk_level_summary": {
+    "vector": {
+      "recall@5": 0.3229,
+      "recall@10": 0.362,
+      "precision@5": 0.15,
+      "precision@10": 0.0875,
+      "hit_rate@5": 0.5312,
+      "mrr": 0.4474
+    },
+    "bm25": {
+      "recall@5": 0.4531,
+      "recall@10": 0.5365,
+      "precision@5": 0.2,
+      "precision@10": 0.125,
+      "hit_rate@5": 0.75,
+      "mrr": 0.4598
+    },
+    "hybrid": {
+      "recall@5": 0.3646,
+      "recall@10": 0.5625,
+      "precision@5": 0.1625,
+      "precision@10": 0.1281,
+      "hit_rate@5": 0.625,
+      "mrr": 0.4848
+    }
+  },
+  "by_query_type_section_summary": {
+    "attribute": {
+      "vector": {
+        "recall@5": 0.3333,
+        "recall@10": 0.6667,
+        "precision@5": 0.2,
+        "precision@10": 0.1481,
+        "hit_rate@5": 0.3333,
+        "mrr": 0.381
+      },
+      "bm25": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "precision@5": 0.3833,
+        "precision@10": 0.3722,
+        "hit_rate@5": 1.0,
+        "mrr": 1.0
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "precision@5": 0.3333,
+        "precision@10": 0.2454,
+        "hit_rate@5": 1.0,
+        "mrr": 0.6667
+      }
+    },
+    "code_example": {
+      "vector": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "precision@5": 0.2,
+        "precision@10": 0.1111,
+        "hit_rate@5": 1.0,
+        "mrr": 1.0
+      },
+      "bm25": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "precision@5": 0.2,
+        "precision@10": 0.125,
+        "hit_rate@5": 1.0,
+        "mrr": 1.0
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "precision@5": 0.2,
+        "precision@10": 0.1429,
+        "hit_rate@5": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "conceptual": {
+      "vector": {
+        "recall@5": 0.6288,
+        "recall@10": 0.6818,
+        "precision@5": 0.2364,
+        "precision@10": 0.1524,
+        "hit_rate@5": 0.7273,
+        "mrr": 0.6242
+      },
+      "bm25": {
+        "recall@5": 0.5,
+        "recall@10": 0.5682,
+        "precision@5": 0.2045,
+        "precision@10": 0.1665,
+        "hit_rate@5": 0.6364,
+        "mrr": 0.5
+      },
+      "hybrid": {
+        "recall@5": 0.5833,
+        "recall@10": 0.7273,
+        "precision@5": 0.2182,
+        "precision@10": 0.1862,
+        "hit_rate@5": 0.6364,
+        "mrr": 0.6162
+      }
+    },
+    "exact_symbol": {
+      "vector": {
+        "recall@5": 0.6333,
+        "recall@10": 0.6917,
+        "precision@5": 0.18,
+        "precision@10": 0.1508,
+        "hit_rate@5": 0.7,
+        "mrr": 0.6417
+      },
+      "bm25": {
+        "recall@5": 0.7583,
+        "recall@10": 0.8083,
+        "precision@5": 0.2133,
+        "precision@10": 0.1977,
+        "hit_rate@5": 1.0,
+        "mrr": 0.6783
+      },
+      "hybrid": {
+        "recall@5": 0.6583,
+        "recall@10": 0.8667,
+        "precision@5": 0.18,
+        "precision@10": 0.1706,
+        "hit_rate@5": 0.9,
+        "mrr": 0.6267
+      }
+    },
+    "exact_syntax": {
+      "vector": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "precision@5": 0.0,
+        "precision@10": 0.0,
+        "hit_rate@5": 0.0,
+        "mrr": 0.0
+      },
+      "bm25": {
+        "recall@5": 0.6667,
+        "recall@10": 0.6667,
+        "precision@5": 0.4,
+        "precision@10": 0.2222,
+        "hit_rate@5": 1.0,
+        "mrr": 0.3333
+      },
+      "hybrid": {
+        "recall@5": 0.0,
+        "recall@10": 0.6667,
+        "precision@5": 0.0,
+        "precision@10": 0.2,
+        "hit_rate@5": 0.0,
+        "mrr": 0.1667
+      }
+    },
+    "identifier": {
+      "vector": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "precision@5": 0.2667,
+        "precision@10": 0.1905,
+        "hit_rate@5": 1.0,
+        "mrr": 0.7778
+      },
+      "bm25": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "precision@5": 0.2667,
+        "precision@10": 0.2148,
+        "hit_rate@5": 1.0,
+        "mrr": 1.0
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "precision@5": 0.2667,
+        "precision@10": 0.2083,
+        "hit_rate@5": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "syntax": {
+      "vector": {
+        "recall@5": 0.6667,
+        "recall@10": 0.8333,
+        "precision@5": 0.1333,
+        "precision@10": 0.1,
+        "hit_rate@5": 0.6667,
+        "mrr": 0.7143
+      },
+      "bm25": {
+        "recall@5": 0.6667,
+        "recall@10": 0.6667,
+        "precision@5": 0.1333,
+        "precision@10": 0.0667,
+        "hit_rate@5": 0.6667,
+        "mrr": 0.4167
+      },
+      "hybrid": {
+        "recall@5": 0.6667,
+        "recall@10": 0.6667,
+        "precision@5": 0.1333,
+        "precision@10": 0.0667,
+        "hit_rate@5": 0.6667,
+        "mrr": 0.5
+      }
+    }
+  },
+  "questions": [
+    {
+      "question_id": "q_01",
+      "query": "What is the difference between a Report and a Form?",
+      "query_type": "conceptual",
+      "expected_section_ids": [
+        "sec_0018",
+        "sec_0015"
+      ],
+      "expected_chunk_ids": [
+        "con_00028",
+        "con_00029",
+        "syn_00001"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "con_00046",
+            "con_00440",
+            "syn_00893",
+            "syn_00866",
+            "syn_01086"
+          ],
+          "top5_sections": [
+            "sec_0019",
+            "sec_0144",
+            "sec_0630",
+            "sec_0625",
+            "sec_0552"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "con_00418",
+            "con_00213",
+            "syn_00095",
+            "con_00216",
+            "syn_00096"
+          ],
+          "top5_sections": [
+            "sec_0138",
+            "sec_0070",
+            "sec_0069",
+            "sec_0133",
+            "sec_0039"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "syn_01086",
+            "code_00399",
+            "con_00046",
+            "con_00418",
+            "con_00440"
+          ],
+          "top5_sections": [
+            "sec_0019",
+            "sec_0203",
+            "sec_0138",
+            "sec_0144",
+            "sec_0070"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_02",
+      "query": "Explain the purpose of a Collection in TDL.",
+      "query_type": "conceptual",
+      "expected_section_ids": [
+        "sec_0081",
+        "sec_0082"
+      ],
+      "expected_chunk_ids": [
+        "con_00251",
+        "con_00252",
+        "con_00260"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.2
+          },
+          "chunk_metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.3333333333333333,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.2
+          },
+          "top5_chunks": [
+            "con_02404",
+            "syn_00109",
+            "con_00763",
+            "con_00253",
+            "con_00251"
+          ],
+          "top5_sections": [
+            "sec_0679",
+            "sec_0084",
+            "sec_0238",
+            "sec_0083",
+            "sec_0081"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "con_00009",
+            "con_00016",
+            "con_00859",
+            "con_00025",
+            "con_00905"
+          ],
+          "top5_sections": [
+            "sec_0007",
+            "sec_0013",
+            "sec_0260",
+            "sec_0016",
+            "sec_0266"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.5,
+            "precision@5": 0.0,
+            "precision@10": 0.1,
+            "hit_rate@5": 0.0,
+            "mrr": 0.1111111111111111
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.3333333333333333,
+            "precision@5": 0.0,
+            "precision@10": 0.1,
+            "hit_rate@5": 0.0,
+            "mrr": 0.1111111111111111
+          },
+          "top5_chunks": [
+            "con_02404",
+            "con_00009",
+            "syn_00109",
+            "con_00016",
+            "con_00763"
+          ],
+          "top5_sections": [
+            "sec_0679",
+            "sec_0007",
+            "sec_0084",
+            "sec_0013",
+            "sec_0238"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_03",
+      "query": "Find the syntax for defining a Field.",
+      "query_type": "syntax",
+      "expected_section_ids": [
+        "sec_0018",
+        "sec_0019"
+      ],
+      "expected_chunk_ids": [
+        "syn_00001"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.5,
+            "precision@5": 0.0,
+            "precision@10": 0.1,
+            "hit_rate@5": 0.0,
+            "mrr": 0.14285714285714285
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "syn_01100",
+            "syn_01119",
+            "syn_01555",
+            "syn_01428",
+            "syn_01577"
+          ],
+          "top5_sections": [
+            "sec_0017",
+            "sec_0066",
+            "sec_0647",
+            "sec_0525",
+            "sec_0671"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "con_00106",
+            "con_00108",
+            "syn_00269",
+            "con_00705",
+            "syn_00270"
+          ],
+          "top5_sections": [
+            "sec_0030",
+            "sec_0031",
+            "sec_0222",
+            "sec_0647"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "syn_01555",
+            "syn_01100",
+            "con_00106",
+            "syn_01119",
+            "con_00108"
+          ],
+          "top5_sections": [
+            "sec_0647",
+            "sec_0017",
+            "sec_0030",
+            "sec_0066",
+            "sec_0031"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_04",
+      "query": "What does ChildOf do in a Collection?",
+      "query_type": "identifier",
+      "expected_section_ids": [
+        "sec_0100"
+      ],
+      "expected_chunk_ids": [
+        "syn_00136",
+        "code_00162"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.14285714285714285,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 0.3333333333333333
+          },
+          "top5_chunks": [
+            "syn_01142",
+            "con_00460",
+            "syn_00136",
+            "con_02409",
+            "code_00162"
+          ],
+          "top5_sections": [
+            "sec_0100",
+            "sec_0150",
+            "sec_0678",
+            "sec_0572",
+            "sec_0101"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1111111111111111,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.25
+          },
+          "top5_chunks": [
+            "syn_01142",
+            "code_00164",
+            "syn_00135",
+            "code_00162",
+            "con_02409"
+          ],
+          "top5_sections": [
+            "sec_0100",
+            "sec_0101",
+            "sec_0099",
+            "sec_0678",
+            "sec_0539"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.125,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 0.25
+          },
+          "top5_chunks": [
+            "syn_01142",
+            "code_00164",
+            "con_02409",
+            "code_00162",
+            "code_00166"
+          ],
+          "top5_sections": [
+            "sec_0100",
+            "sec_0101",
+            "sec_0678",
+            "sec_0096",
+            "sec_0150"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_05",
+      "query": "Find examples using $$IsEmpty",
+      "query_type": "exact_symbol",
+      "expected_section_ids": [
+        "sec_0040",
+        "sec_0143",
+        "sec_0144",
+        "sec_0153"
+      ],
+      "expected_chunk_ids": [
+        "code_00059",
+        "code_00248",
+        "code_00254",
+        "code_00282"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.25,
+            "precision@5": 0.0,
+            "precision@10": 0.16666666666666666,
+            "hit_rate@5": 0.0,
+            "mrr": 0.16666666666666666
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.25,
+            "precision@5": 0.0,
+            "precision@10": 0.1,
+            "hit_rate@5": 0.0,
+            "mrr": 0.125
+          },
+          "top5_chunks": [
+            "code_01252",
+            "syn_00428",
+            "con_01078",
+            "syn_00218",
+            "code_01198"
+          ],
+          "top5_sections": [
+            "sec_0559",
+            "sec_0315",
+            "sec_0164",
+            "sec_0552",
+            "sec_0513"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 0.25,
+            "recall@10": 0.75,
+            "precision@5": 0.2,
+            "precision@10": 0.3333333333333333,
+            "hit_rate@5": 1.0,
+            "mrr": 0.2
+          },
+          "chunk_metrics": {
+            "recall@5": 0.25,
+            "recall@10": 0.75,
+            "precision@5": 0.2,
+            "precision@10": 0.3,
+            "hit_rate@5": 1.0,
+            "mrr": 0.2
+          },
+          "top5_chunks": [
+            "syn_00218",
+            "con_01078",
+            "code_01200",
+            "code_01252",
+            "code_00248"
+          ],
+          "top5_sections": [
+            "sec_0164",
+            "sec_0315",
+            "sec_0552",
+            "sec_0559",
+            "sec_0143"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 0.25,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.2222222222222222,
+            "hit_rate@5": 1.0,
+            "mrr": 0.2
+          },
+          "chunk_metrics": {
+            "recall@5": 0.25,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 0.2
+          },
+          "top5_chunks": [
+            "code_01252",
+            "syn_00218",
+            "con_01078",
+            "code_01200",
+            "code_00248"
+          ],
+          "top5_sections": [
+            "sec_0559",
+            "sec_0164",
+            "sec_0315",
+            "sec_0552",
+            "sec_0143"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_06",
+      "query": "Explain the Set As attribute.",
+      "query_type": "attribute",
+      "expected_section_ids": [
+        "sec_0019"
+      ],
+      "expected_chunk_ids": [
+        "syn_00005",
+        "syn_00006",
+        "code_00013"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 1.0,
+            "precision@5": 0.0,
+            "precision@10": 0.1111111111111111,
+            "hit_rate@5": 0.0,
+            "mrr": 0.14285714285714285
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "syn_00394",
+            "syn_00116",
+            "syn_00396",
+            "syn_00891",
+            "syn_00888"
+          ],
+          "top5_sections": [
+            "sec_0286",
+            "sec_0086",
+            "sec_0287",
+            "sec_0629",
+            "sec_0615"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.16666666666666666,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.3333333333333333,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "code_00013",
+            "code_01342",
+            "code_00439",
+            "code_01345",
+            "code_01340"
+          ],
+          "top5_sections": [
+            "sec_0019",
+            "sec_0594",
+            "sec_0223",
+            "sec_0495",
+            "sec_0476"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.125,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "chunk_metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.3333333333333333,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "top5_chunks": [
+            "syn_00394",
+            "code_00013",
+            "syn_00116",
+            "code_01342",
+            "syn_00396"
+          ],
+          "top5_sections": [
+            "sec_0286",
+            "sec_0019",
+            "sec_0086",
+            "sec_0594",
+            "sec_0287"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_07",
+      "query": "Retrieve the complete Hello TDL program.",
+      "query_type": "code_example",
+      "expected_section_ids": [
+        "sec_0016"
+      ],
+      "expected_chunk_ids": [
+        "code_00008",
+        "con_00026"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1111111111111111,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "con_00025",
+            "con_00041",
+            "con_00060",
+            "con_02330",
+            "con_00019"
+          ],
+          "top5_sections": [
+            "sec_0016",
+            "sec_0019",
+            "sec_0662",
+            "sec_0013",
+            "sec_0095"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.125,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "top5_chunks": [
+            "con_00025",
+            "con_00026",
+            "con_00009",
+            "con_00014",
+            "code_00008"
+          ],
+          "top5_sections": [
+            "sec_0016",
+            "sec_0007",
+            "sec_0011",
+            "sec_0012",
+            "sec_0017"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.14285714285714285,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "top5_chunks": [
+            "con_00025",
+            "con_00026",
+            "con_00014",
+            "con_01695",
+            "code_00008"
+          ],
+          "top5_sections": [
+            "sec_0016",
+            "sec_0011",
+            "sec_0523",
+            "sec_0019",
+            "sec_0007"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_08",
+      "query": "Find the syntax for adding a menu item before @@locQuit",
+      "query_type": "exact_symbol",
+      "expected_section_ids": [
+        "sec_0040"
+      ],
+      "expected_chunk_ids": [
+        "code_00059"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1111111111111111,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "code_00059",
+            "code_00318",
+            "syn_01155",
+            "syn_01171",
+            "syn_00250"
+          ],
+          "top5_sections": [
+            "sec_0040",
+            "sec_0169",
+            "sec_0120",
+            "sec_0155",
+            "sec_0206"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.14285714285714285,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "code_00059",
+            "syn_01171",
+            "syn_01155",
+            "con_00370",
+            "con_02596"
+          ],
+          "top5_sections": [
+            "sec_0040",
+            "sec_0155",
+            "sec_0120",
+            "sec_0123",
+            "sec_0734"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1111111111111111,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "code_00059",
+            "syn_01171",
+            "syn_01155",
+            "syn_00269",
+            "code_00318"
+          ],
+          "top5_sections": [
+            "sec_0040",
+            "sec_0155",
+            "sec_0120",
+            "sec_0222",
+            "sec_0169"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_09",
+      "query": "How do I customise the Gateway of Tally menu using #Menu?",
+      "query_type": "exact_symbol",
+      "expected_section_ids": [
+        "sec_0034",
+        "sec_0039",
+        "sec_0016"
+      ],
+      "expected_chunk_ids": [
+        "code_00054",
+        "code_00058",
+        "code_00008"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.2,
+            "precision@10": 0.3333333333333333,
+            "hit_rate@5": 1.0,
+            "mrr": 0.25
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.0,
+            "precision@10": 0.2,
+            "hit_rate@5": 0.0,
+            "mrr": 0.125
+          },
+          "top5_chunks": [
+            "code_00204",
+            "code_00212",
+            "code_00447",
+            "con_00113",
+            "code_01090"
+          ],
+          "top5_sections": [
+            "sec_0123",
+            "sec_0122",
+            "sec_0226",
+            "sec_0034",
+            "sec_0517"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.3333333333333333,
+            "precision@5": 0.2,
+            "precision@10": 0.16666666666666666,
+            "hit_rate@5": 1.0,
+            "mrr": 0.25
+          },
+          "chunk_metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.3333333333333333,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.2
+          },
+          "top5_chunks": [
+            "code_00204",
+            "code_00201",
+            "code_00212",
+            "code_00447",
+            "code_00058"
+          ],
+          "top5_sections": [
+            "sec_0123",
+            "sec_0122",
+            "sec_0226",
+            "sec_0039",
+            "sec_0517"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.2,
+            "precision@10": 0.2857142857142857,
+            "hit_rate@5": 1.0,
+            "mrr": 0.2
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.0,
+            "precision@10": 0.2,
+            "hit_rate@5": 0.0,
+            "mrr": 0.16666666666666666
+          },
+          "top5_chunks": [
+            "code_00204",
+            "code_00212",
+            "code_00447",
+            "code_00201",
+            "code_01090"
+          ],
+          "top5_sections": [
+            "sec_0123",
+            "sec_0122",
+            "sec_0226",
+            "sec_0517",
+            "sec_0039"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_10",
+      "query": "Find [Collection : My Collection] examples.",
+      "query_type": "exact_syntax",
+      "expected_section_ids": [
+        "sec_0100",
+        "sec_0101",
+        "sec_0102"
+      ],
+      "expected_chunk_ids": [
+        "code_00162",
+        "code_00164"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "con_00251",
+            "con_00252",
+            "con_00291",
+            "code_00130",
+            "syn_00133"
+          ],
+          "top5_sections": [
+            "sec_0081",
+            "sec_0082",
+            "sec_0095",
+            "sec_0085",
+            "sec_0099"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.4,
+            "precision@10": 0.2222222222222222,
+            "hit_rate@5": 1.0,
+            "mrr": 0.3333333333333333
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.3333333333333333
+          },
+          "top5_chunks": [
+            "code_00130",
+            "code_00268",
+            "code_00164",
+            "syn_01142",
+            "code_00180"
+          ],
+          "top5_sections": [
+            "sec_0085",
+            "sec_0150",
+            "sec_0101",
+            "sec_0100",
+            "sec_0109"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.0,
+            "precision@10": 0.2,
+            "hit_rate@5": 0.0,
+            "mrr": 0.16666666666666666
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.5,
+            "precision@5": 0.0,
+            "precision@10": 0.1,
+            "hit_rate@5": 0.0,
+            "mrr": 0.16666666666666666
+          },
+          "top5_chunks": [
+            "code_00130",
+            "code_00268",
+            "con_00251",
+            "con_00252",
+            "con_00291"
+          ],
+          "top5_sections": [
+            "sec_0085",
+            "sec_0150",
+            "sec_0081",
+            "sec_0082",
+            "sec_0095"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_11",
+      "query": "How do Part and Line definitions work together in a Form?",
+      "query_type": "conceptual",
+      "expected_section_ids": [
+        "sec_0015",
+        "sec_0018"
+      ],
+      "expected_chunk_ids": [
+        "con_00028",
+        "con_00029"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "syn_00016",
+            "syn_00061",
+            "syn_00063",
+            "con_02310",
+            "con_02309"
+          ],
+          "top5_sections": [
+            "sec_0019",
+            "sec_0050",
+            "sec_0655",
+            "sec_0201",
+            "sec_0048"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.14285714285714285,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.3333333333333333
+          },
+          "top5_chunks": [
+            "con_00686",
+            "con_00030",
+            "con_00028",
+            "con_00137",
+            "con_00128"
+          ],
+          "top5_sections": [
+            "sec_0218",
+            "sec_0018",
+            "sec_0048",
+            "sec_0043",
+            "sec_0076"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.5,
+            "precision@5": 0.0,
+            "precision@10": 0.16666666666666666,
+            "hit_rate@5": 0.0,
+            "mrr": 0.16666666666666666
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.5,
+            "precision@5": 0.0,
+            "precision@10": 0.1,
+            "hit_rate@5": 0.0,
+            "mrr": 0.1111111111111111
+          },
+          "top5_chunks": [
+            "con_00137",
+            "con_00139",
+            "syn_01565",
+            "syn_00016",
+            "con_00686"
+          ],
+          "top5_sections": [
+            "sec_0048",
+            "sec_0655",
+            "sec_0019",
+            "sec_0218",
+            "sec_0050"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_12",
+      "query": "What is BelongsTo in a Collection?",
+      "query_type": "identifier",
+      "expected_section_ids": [
+        "sec_0101"
+      ],
+      "expected_chunk_ids": [
+        "con_00307",
+        "code_00164"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.14285714285714285,
+            "hit_rate@5": 1.0,
+            "mrr": 0.3333333333333333
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.3333333333333333
+          },
+          "top5_chunks": [
+            "syn_00413",
+            "syn_00417",
+            "code_00164",
+            "syn_00137",
+            "syn_01143"
+          ],
+          "top5_sections": [
+            "sec_0297",
+            "sec_0301",
+            "sec_0101",
+            "sec_0153",
+            "sec_0202"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "top5_chunks": [
+            "syn_01143",
+            "code_00164",
+            "syn_00137",
+            "syn_00135",
+            "con_00307"
+          ],
+          "top5_sections": [
+            "sec_0101",
+            "sec_0099",
+            "sec_0138",
+            "sec_0275",
+            "sec_0280"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.16666666666666666,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "code_00164",
+            "syn_01143",
+            "syn_00137",
+            "syn_00413",
+            "syn_00417"
+          ],
+          "top5_sections": [
+            "sec_0101",
+            "sec_0297",
+            "sec_0301",
+            "sec_0099",
+            "sec_0153"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_13",
+      "query": "How do I filter objects in a Collection using Filter?",
+      "query_type": "attribute",
+      "expected_section_ids": [
+        "sec_0102"
+      ],
+      "expected_chunk_ids": [
+        "syn_00139"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "con_00304",
+            "syn_01034",
+            "con_00316",
+            "syn_00772",
+            "con_00320"
+          ],
+          "top5_sections": [
+            "sec_0099",
+            "sec_0708",
+            "sec_0105",
+            "sec_0572",
+            "sec_0096"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "syn_00139",
+            "syn_01032",
+            "syn_00972",
+            "syn_01569",
+            "syn_01603"
+          ],
+          "top5_sections": [
+            "sec_0102",
+            "sec_0707",
+            "sec_0659",
+            "sec_0704",
+            "sec_0709"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1111111111111111,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "chunk_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "top5_chunks": [
+            "syn_01032",
+            "syn_00139",
+            "syn_00967",
+            "con_00304",
+            "syn_01034"
+          ],
+          "top5_sections": [
+            "sec_0707",
+            "sec_0102",
+            "sec_0656",
+            "sec_0099",
+            "sec_0708"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_14",
+      "query": "How can I retrieve ledger information from a particular group?",
+      "query_type": "conceptual",
+      "expected_section_ids": [
+        "sec_0100",
+        "sec_0101",
+        "sec_0081"
+      ],
+      "expected_chunk_ids": [
+        "code_00162",
+        "code_00164"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.3333333333333333,
+            "precision@5": 0.0,
+            "precision@10": 0.14285714285714285,
+            "hit_rate@5": 0.0,
+            "mrr": 0.16666666666666666
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "con_02561",
+            "syn_00147",
+            "con_02375",
+            "con_01919",
+            "con_02398"
+          ],
+          "top5_sections": [
+            "sec_0702",
+            "sec_0105",
+            "sec_0674",
+            "sec_0572",
+            "sec_0677"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "con_02590",
+            "con_02591",
+            "con_02595",
+            "con_00114",
+            "con_00003"
+          ],
+          "top5_sections": [
+            "sec_0731",
+            "sec_0732",
+            "sec_0733",
+            "sec_0035",
+            "sec_0003"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "con_02590",
+            "con_02398",
+            "con_00304",
+            "code_01585",
+            "con_02561"
+          ],
+          "top5_sections": [
+            "sec_0731",
+            "sec_0677",
+            "sec_0099",
+            "sec_0661",
+            "sec_0702"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_15",
+      "query": "How are local formulas defined using @?",
+      "query_type": "exact_symbol",
+      "expected_section_ids": [
+        "sec_0029",
+        "sec_0030"
+      ],
+      "expected_chunk_ids": [
+        "code_00049",
+        "code_00050",
+        "con_00104"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.2857142857142857,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "con_00106",
+            "con_00108",
+            "con_01005",
+            "con_02396",
+            "syn_01584"
+          ],
+          "top5_sections": [
+            "sec_0030",
+            "sec_0031",
+            "sec_0289",
+            "sec_0677",
+            "sec_0029"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.3333333333333333,
+            "precision@5": 0.0,
+            "precision@10": 0.1,
+            "hit_rate@5": 0.0,
+            "mrr": 0.14285714285714285
+          },
+          "top5_chunks": [
+            "con_00106",
+            "con_00107",
+            "syn_00269",
+            "con_00969",
+            "con_00856"
+          ],
+          "top5_sections": [
+            "sec_0030",
+            "sec_0222",
+            "sec_0258",
+            "sec_0626",
+            "sec_0072"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.125,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "con_00106",
+            "con_00107",
+            "con_00108",
+            "con_01005",
+            "code_00116"
+          ],
+          "top5_sections": [
+            "sec_0030",
+            "sec_0031",
+            "sec_0289",
+            "sec_0072",
+            "sec_0035"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_16",
+      "query": "How are global formulas defined using @@?",
+      "query_type": "exact_symbol",
+      "expected_section_ids": [
+        "sec_0029",
+        "sec_0031"
+      ],
+      "expected_chunk_ids": [
+        "code_00052",
+        "con_00108",
+        "con_00109"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.25,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00108",
+            "con_00106",
+            "con_00309",
+            "con_00105",
+            "con_00109"
+          ],
+          "top5_sections": [
+            "sec_0031",
+            "sec_0030",
+            "sec_0096",
+            "sec_0029",
+            "sec_0289"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.14285714285714285,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00108",
+            "con_00368",
+            "con_00109",
+            "ref_00033",
+            "syn_00269"
+          ],
+          "top5_sections": [
+            "sec_0031",
+            "sec_0122",
+            "sec_0222",
+            "sec_0258",
+            "sec_0692"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.25,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00108",
+            "con_00109",
+            "con_00106",
+            "con_00114",
+            "con_02474"
+          ],
+          "top5_sections": [
+            "sec_0031",
+            "sec_0030",
+            "sec_0035",
+            "sec_0692",
+            "sec_0122"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_17",
+      "query": "How do you reference a Field using # prefix?",
+      "query_type": "exact_symbol",
+      "expected_section_ids": [
+        "sec_0033"
+      ],
+      "expected_chunk_ids": [
+        "code_00053",
+        "con_00110",
+        "con_00111"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1111111111111111,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00110",
+            "con_00112",
+            "con_00109",
+            "syn_00906",
+            "syn_00043"
+          ],
+          "top5_sections": [
+            "sec_0033",
+            "sec_0034",
+            "sec_0031",
+            "sec_0633",
+            "sec_0041"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.16666666666666666,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00110",
+            "con_00966",
+            "con_00111",
+            "syn_00373",
+            "con_00109"
+          ],
+          "top5_sections": [
+            "sec_0033",
+            "sec_0269",
+            "sec_0031",
+            "sec_0030",
+            "sec_0034"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.125,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00110",
+            "con_00109",
+            "con_00112",
+            "con_00111",
+            "con_00966"
+          ],
+          "top5_sections": [
+            "sec_0033",
+            "sec_0031",
+            "sec_0034",
+            "sec_0269",
+            "sec_0633"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_18",
+      "query": "Explain the usage of $ and $$ prefixes in TDL.",
+      "query_type": "exact_symbol",
+      "expected_section_ids": [
+        "sec_0036"
+      ],
+      "expected_chunk_ids": [
+        "con_00116"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "con_00095",
+            "syn_00037",
+            "syn_00041",
+            "con_00109",
+            "con_00117"
+          ],
+          "top5_sections": [
+            "sec_0024",
+            "sec_0026",
+            "sec_0031",
+            "sec_0037",
+            "sec_0039"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.125,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "chunk_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "top5_chunks": [
+            "con_00105",
+            "con_00116",
+            "ref_00028",
+            "con_00101",
+            "syn_00041"
+          ],
+          "top5_sections": [
+            "sec_0029",
+            "sec_0036",
+            "sec_0026",
+            "sec_0007",
+            "sec_0017"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.14285714285714285,
+            "hit_rate@5": 1.0,
+            "mrr": 0.2
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 1.0,
+            "precision@5": 0.0,
+            "precision@10": 0.1,
+            "hit_rate@5": 0.0,
+            "mrr": 0.16666666666666666
+          },
+          "top5_chunks": [
+            "con_00105",
+            "syn_00041",
+            "con_00699",
+            "con_00095",
+            "syn_00037"
+          ],
+          "top5_sections": [
+            "sec_0029",
+            "sec_0026",
+            "sec_0220",
+            "sec_0024",
+            "sec_0036"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_19",
+      "query": "How do you write comments in TDL using ;, ;; and /* */?",
+      "query_type": "syntax",
+      "expected_section_ids": [
+        "sec_0039"
+      ],
+      "expected_chunk_ids": [
+        "code_00058",
+        "con_00121"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00121",
+            "con_00656",
+            "con_00699",
+            "con_00095",
+            "con_00015"
+          ],
+          "top5_sections": [
+            "sec_0039",
+            "sec_0208",
+            "sec_0220",
+            "sec_0024",
+            "sec_0012"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.25
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.25
+          },
+          "top5_chunks": [
+            "con_00656",
+            "con_00859",
+            "con_01414",
+            "con_00121",
+            "con_00088"
+          ],
+          "top5_sections": [
+            "sec_0208",
+            "sec_0260",
+            "sec_0443",
+            "sec_0039",
+            "sec_0023"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "top5_chunks": [
+            "con_00656",
+            "con_00121",
+            "con_00699",
+            "con_00014",
+            "con_00353"
+          ],
+          "top5_sections": [
+            "sec_0208",
+            "sec_0039",
+            "sec_0220",
+            "sec_0011",
+            "sec_0118"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_20",
+      "query": "How does line continuation character + work in TDL?",
+      "query_type": "syntax",
+      "expected_section_ids": [
+        "sec_0040"
+      ],
+      "expected_chunk_ids": [
+        "code_00059",
+        "con_00123"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00123",
+            "con_00656",
+            "con_01741",
+            "con_00121",
+            "code_01027"
+          ],
+          "top5_sections": [
+            "sec_0040",
+            "sec_0208",
+            "sec_0541",
+            "sec_0039",
+            "sec_0490"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00123",
+            "con_00656",
+            "con_00859",
+            "con_00353",
+            "con_00976"
+          ],
+          "top5_sections": [
+            "sec_0040",
+            "sec_0208",
+            "sec_0260",
+            "sec_0118",
+            "sec_0276"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00123",
+            "con_00656",
+            "con_00014",
+            "con_00104",
+            "con_00699"
+          ],
+          "top5_sections": [
+            "sec_0040",
+            "sec_0208",
+            "sec_0011",
+            "sec_0030",
+            "sec_0220"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_21",
+      "query": "What is the _ symbol used for in TDL?",
+      "query_type": "exact_symbol",
+      "expected_section_ids": [
+        "sec_0041"
+      ],
+      "expected_chunk_ids": [
+        "con_00124",
+        "con_00125",
+        "syn_00043"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "con_00095",
+            "syn_00041",
+            "syn_00037",
+            "con_00104",
+            "con_00699"
+          ],
+          "top5_sections": [
+            "sec_0024",
+            "sec_0026",
+            "sec_0030",
+            "sec_0220",
+            "sec_0727"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.16666666666666666,
+            "hit_rate@5": 1.0,
+            "mrr": 0.3333333333333333
+          },
+          "chunk_metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.3333333333333333,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.3333333333333333
+          },
+          "top5_chunks": [
+            "con_00974",
+            "con_00905",
+            "syn_00043",
+            "syn_00373",
+            "con_01107"
+          ],
+          "top5_sections": [
+            "sec_0274",
+            "sec_0266",
+            "sec_0041",
+            "sec_0269",
+            "sec_0334"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 1.0,
+            "precision@5": 0.0,
+            "precision@10": 0.1111111111111111,
+            "hit_rate@5": 0.0,
+            "mrr": 0.16666666666666666
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.3333333333333333,
+            "precision@5": 0.0,
+            "precision@10": 0.1,
+            "hit_rate@5": 0.0,
+            "mrr": 0.14285714285714285
+          },
+          "top5_chunks": [
+            "con_00699",
+            "con_00095",
+            "con_00974",
+            "syn_00041",
+            "con_00905"
+          ],
+          "top5_sections": [
+            "sec_0220",
+            "sec_0024",
+            "sec_0274",
+            "sec_0026",
+            "sec_0266"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_22",
+      "query": "How do you reinitialize a definition using *?",
+      "query_type": "exact_symbol",
+      "expected_section_ids": [
+        "sec_0042"
+      ],
+      "expected_chunk_ids": [
+        "code_00062",
+        "con_00127"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.125,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00127",
+            "syn_00252",
+            "code_00405",
+            "con_00112",
+            "code_00062"
+          ],
+          "top5_sections": [
+            "sec_0042",
+            "sec_0210",
+            "sec_0034",
+            "sec_0293",
+            "sec_0515"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.3333333333333333
+          },
+          "top5_chunks": [
+            "syn_00252",
+            "code_00405",
+            "con_00127",
+            "con_00104",
+            "syn_00253"
+          ],
+          "top5_sections": [
+            "sec_0210",
+            "sec_0042",
+            "sec_0030",
+            "sec_0341",
+            "sec_0031"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.16666666666666666,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "top5_chunks": [
+            "syn_00252",
+            "con_00127",
+            "code_00405",
+            "con_00112",
+            "con_00109"
+          ],
+          "top5_sections": [
+            "sec_0210",
+            "sec_0042",
+            "sec_0034",
+            "sec_0031",
+            "sec_0030"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_23",
+      "query": "How do optional definitions work with !?",
+      "query_type": "exact_symbol",
+      "expected_section_ids": [
+        "sec_0043"
+      ],
+      "expected_chunk_ids": [
+        "con_00128",
+        "con_00129",
+        "code_00064"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.125,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.3333333333333333,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00128",
+            "syn_00034",
+            "con_00078",
+            "con_00127",
+            "syn_01102"
+          ],
+          "top5_sections": [
+            "sec_0043",
+            "sec_0020",
+            "sec_0042",
+            "sec_0053",
+            "sec_0599"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.3333333333333333,
+            "precision@10": 0.3333333333333333,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00128",
+            "syn_01102",
+            "con_02308",
+            "con_00028",
+            "con_00129"
+          ],
+          "top5_sections": [
+            "sec_0043",
+            "sec_0655",
+            "sec_0018"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.16666666666666666,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00128",
+            "syn_01102",
+            "con_00127",
+            "syn_00034",
+            "con_00078"
+          ],
+          "top5_sections": [
+            "sec_0043",
+            "sec_0042",
+            "sec_0020",
+            "sec_0655",
+            "sec_0018"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_24",
+      "query": "How do Local, Add, and Option modifiers work?",
+      "query_type": "conceptual",
+      "expected_section_ids": [
+        "sec_0020"
+      ],
+      "expected_chunk_ids": [
+        "syn_01095",
+        "syn_01097",
+        "code_00032"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.16666666666666666,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "syn_00875",
+            "syn_00023",
+            "syn_00877",
+            "syn_00030",
+            "con_00648"
+          ],
+          "top5_sections": [
+            "sec_0626",
+            "sec_0020",
+            "sec_0203",
+            "sec_0072",
+            "sec_0289"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.25,
+            "precision@10": 0.25,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.3333333333333333,
+            "precision@5": 0.0,
+            "precision@10": 0.1,
+            "hit_rate@5": 0.0,
+            "mrr": 0.14285714285714285
+          },
+          "top5_chunks": [
+            "syn_00023",
+            "syn_00030",
+            "syn_00875",
+            "con_00106",
+            "syn_01098"
+          ],
+          "top5_sections": [
+            "sec_0020",
+            "sec_0626",
+            "sec_0030",
+            "sec_0153"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "syn_00023",
+            "syn_00875",
+            "syn_00030",
+            "syn_00877",
+            "syn_00876"
+          ],
+          "top5_sections": [
+            "sec_0020",
+            "sec_0626",
+            "sec_0289",
+            "sec_0030",
+            "sec_0203"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_25",
+      "query": "How do User Defined Functions work in TDL?",
+      "query_type": "conceptual",
+      "expected_section_ids": [
+        "sec_0258"
+      ],
+      "expected_chunk_ids": [
+        "con_00856",
+        "code_00657"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1111111111111111,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00856",
+            "con_00859",
+            "con_01203",
+            "con_00746",
+            "syn_00333"
+          ],
+          "top5_sections": [
+            "sec_0258",
+            "sec_0260",
+            "sec_0362",
+            "sec_0231",
+            "sec_0662"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.14285714285714285,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "top5_chunks": [
+            "con_00859",
+            "con_00856",
+            "con_00969",
+            "syn_00333",
+            "con_00746"
+          ],
+          "top5_sections": [
+            "sec_0260",
+            "sec_0258",
+            "sec_0231",
+            "sec_0266",
+            "sec_0013"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.14285714285714285,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00856",
+            "con_00859",
+            "con_00746",
+            "syn_00333",
+            "con_00905"
+          ],
+          "top5_sections": [
+            "sec_0258",
+            "sec_0260",
+            "sec_0231",
+            "sec_0266",
+            "sec_0662"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_26",
+      "query": "What is a User Defined Field (UDF) in Tally.ERP 9?",
+      "query_type": "conceptual",
+      "expected_section_ids": [
+        "sec_0137",
+        "sec_0138"
+      ],
+      "expected_chunk_ids": [
+        "con_00417",
+        "con_00418"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.2222222222222222,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00417",
+            "con_00418",
+            "con_00422",
+            "con_01236",
+            "syn_00098"
+          ],
+          "top5_sections": [
+            "sec_0137",
+            "sec_0138",
+            "sec_0377",
+            "sec_0068",
+            "sec_0142"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "top5_chunks": [
+            "con_00579",
+            "con_00418",
+            "con_00580",
+            "con_00746",
+            "con_00423"
+          ],
+          "top5_sections": [
+            "sec_0185",
+            "sec_0138",
+            "sec_0186",
+            "sec_0231",
+            "sec_0140"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.2222222222222222,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00418",
+            "con_00417",
+            "con_00579",
+            "con_00422",
+            "con_00580"
+          ],
+          "top5_sections": [
+            "sec_0138",
+            "sec_0137",
+            "sec_0185",
+            "sec_0186",
+            "sec_0142"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_27",
+      "query": "Explain Field Level Attribute Validate, Unique, and Notify.",
+      "query_type": "attribute",
+      "expected_section_ids": [
+        "sec_0164",
+        "sec_0165",
+        "sec_0166"
+      ],
+      "expected_chunk_ids": [
+        "code_00313",
+        "code_00314",
+        "code_00315"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.6,
+            "precision@10": 0.3333333333333333,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "syn_00221",
+            "syn_00217",
+            "syn_00219",
+            "syn_00461",
+            "syn_00222"
+          ],
+          "top5_sections": [
+            "sec_0166",
+            "sec_0164",
+            "sec_0165",
+            "sec_0344",
+            "sec_0167"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.75,
+            "precision@10": 0.75,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.3333333333333333,
+            "precision@5": 0.0,
+            "precision@10": 0.1,
+            "hit_rate@5": 0.0,
+            "mrr": 0.1111111111111111
+          },
+          "top5_chunks": [
+            "syn_00221",
+            "syn_00217",
+            "syn_00219",
+            "con_00528",
+            "syn_00218"
+          ],
+          "top5_sections": [
+            "sec_0166",
+            "sec_0164",
+            "sec_0165",
+            "sec_0167"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.6,
+            "precision@10": 0.5,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "syn_00221",
+            "syn_00217",
+            "syn_00219",
+            "syn_00222",
+            "syn_00223"
+          ],
+          "top5_sections": [
+            "sec_0166",
+            "sec_0164",
+            "sec_0165",
+            "sec_0167",
+            "sec_0344"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_28",
+      "query": "How do Variables work in TDL?",
+      "query_type": "conceptual",
+      "expected_section_ids": [
+        "sec_0068"
+      ],
+      "expected_chunk_ids": [
+        "con_00198",
+        "con_00199"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1111111111111111,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00198",
+            "con_00197",
+            "con_02081",
+            "con_02082",
+            "con_02507"
+          ],
+          "top5_sections": [
+            "sec_0068",
+            "sec_0067",
+            "sec_0615",
+            "sec_0616",
+            "sec_0710"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "precision@5": 0.0,
+            "precision@10": 0.0,
+            "hit_rate@5": 0.0,
+            "mrr": 0.0
+          },
+          "top5_chunks": [
+            "con_00859",
+            "con_00860",
+            "con_00976",
+            "con_01075",
+            "con_00088"
+          ],
+          "top5_sections": [
+            "sec_0260",
+            "sec_0276",
+            "sec_0314",
+            "sec_0023",
+            "sec_0011"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.2,
+            "precision@10": 0.1111111111111111,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.5
+          },
+          "top5_chunks": [
+            "con_00905",
+            "con_00198",
+            "con_00859",
+            "con_00197",
+            "con_00860"
+          ],
+          "top5_sections": [
+            "sec_0266",
+            "sec_0068",
+            "sec_0260",
+            "sec_0067",
+            "sec_0615"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_29",
+      "query": "Explain Global Actions and Object Specific Actions in TDL.",
+      "query_type": "conceptual",
+      "expected_section_ids": [
+        "sec_0118",
+        "sec_0122",
+        "sec_0131"
+      ],
+      "expected_chunk_ids": [
+        "con_00353",
+        "con_00368",
+        "con_00408"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00368",
+            "con_00083",
+            "con_00355",
+            "con_00416",
+            "con_00353"
+          ],
+          "top5_sections": [
+            "sec_0122",
+            "sec_0021",
+            "sec_0119",
+            "sec_0136",
+            "sec_0118"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.6,
+            "precision@10": 0.42857142857142855,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.6,
+            "precision@10": 0.3,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00368",
+            "con_00408",
+            "con_00083",
+            "ref_00033",
+            "con_00353"
+          ],
+          "top5_sections": [
+            "sec_0122",
+            "sec_0131",
+            "sec_0021",
+            "sec_0118",
+            "sec_0119"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.375,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.3,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00368",
+            "con_00083",
+            "con_00353",
+            "con_00355",
+            "con_00416"
+          ],
+          "top5_sections": [
+            "sec_0122",
+            "sec_0021",
+            "sec_0118",
+            "sec_0119",
+            "sec_0136"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_30",
+      "query": "How does $$CollectionFieldByKey function work?",
+      "query_type": "identifier",
+      "expected_section_ids": [
+        "sec_0111",
+        "sec_0251"
+      ],
+      "expected_chunk_ids": [
+        "code_00183",
+        "con_00333",
+        "code_00519"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.2857142857142857,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.3333333333333333,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.2
+          },
+          "top5_chunks": [
+            "syn_00155",
+            "syn_00313",
+            "con_00332",
+            "syn_01150",
+            "code_00519"
+          ],
+          "top5_sections": [
+            "sec_0111",
+            "sec_0251",
+            "sec_0110",
+            "sec_0238",
+            "sec_0113"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.3333333333333333,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 0.25
+          },
+          "top5_chunks": [
+            "syn_00155",
+            "syn_01150",
+            "syn_00313",
+            "code_00519",
+            "con_00334"
+          ],
+          "top5_sections": [
+            "sec_0111",
+            "sec_0251",
+            "sec_0110",
+            "sec_0252",
+            "sec_0250"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.3333333333333333,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 0.2
+          },
+          "top5_chunks": [
+            "syn_00155",
+            "syn_00313",
+            "syn_01150",
+            "con_00332",
+            "code_00519"
+          ],
+          "top5_sections": [
+            "sec_0111",
+            "sec_0251",
+            "sec_0110",
+            "sec_0238",
+            "sec_0252"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_31",
+      "query": "How do you associate an object at Report, Part, Line, or Field level?",
+      "query_type": "conceptual",
+      "expected_section_ids": [
+        "sec_0088",
+        "sec_0089",
+        "sec_0090",
+        "sec_0092"
+      ],
+      "expected_chunk_ids": [
+        "con_00268",
+        "code_00138",
+        "con_00278",
+        "con_00284"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 0.75,
+            "recall@10": 1.0,
+            "precision@5": 0.6,
+            "precision@10": 0.4,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00278",
+            "con_00679",
+            "con_00667",
+            "con_00268",
+            "ref_00030"
+          ],
+          "top5_sections": [
+            "sec_0090",
+            "sec_0215",
+            "sec_0213",
+            "sec_0088",
+            "sec_0092"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.75,
+            "precision@5": 0.4,
+            "precision@10": 0.3333333333333333,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.25,
+            "recall@10": 0.25,
+            "precision@5": 0.2,
+            "precision@10": 0.1,
+            "hit_rate@5": 1.0,
+            "mrr": 0.3333333333333333
+          },
+          "top5_chunks": [
+            "con_00272",
+            "con_00274",
+            "con_00278",
+            "con_00679",
+            "con_00672"
+          ],
+          "top5_sections": [
+            "sec_0089",
+            "sec_0090",
+            "sec_0215",
+            "sec_0214",
+            "sec_0216"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 0.75,
+            "recall@10": 1.0,
+            "precision@5": 0.6,
+            "precision@10": 0.4444444444444444,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.25,
+            "recall@10": 0.5,
+            "precision@5": 0.2,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00278",
+            "con_00679",
+            "con_00272",
+            "con_00667",
+            "ref_00030"
+          ],
+          "top5_sections": [
+            "sec_0090",
+            "sec_0215",
+            "sec_0089",
+            "sec_0213",
+            "sec_0092"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "q_32",
+      "query": "How do you write remote compliant TDL reports?",
+      "query_type": "conceptual",
+      "expected_section_ids": [
+        "sec_0181",
+        "sec_0195"
+      ],
+      "expected_chunk_ids": [
+        "con_00574",
+        "con_00609",
+        "code_00370"
+      ],
+      "methods": {
+        "vector": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.2222222222222222,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00609",
+            "con_00574",
+            "syn_00329",
+            "code_00003",
+            "con_00585"
+          ],
+          "top5_sections": [
+            "sec_0195",
+            "sec_0181",
+            "sec_0254",
+            "sec_0013",
+            "sec_0190"
+          ]
+        },
+        "bm25": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.3333333333333333,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.3,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00609",
+            "con_00574",
+            "con_00583",
+            "code_00369",
+            "con_00611"
+          ],
+          "top5_sections": [
+            "sec_0195",
+            "sec_0181",
+            "sec_0190",
+            "sec_0002",
+            "sec_0013"
+          ]
+        },
+        "hybrid": {
+          "section_metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "precision@5": 0.4,
+            "precision@10": 0.2857142857142857,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "chunk_metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 0.6666666666666666,
+            "precision@5": 0.4,
+            "precision@10": 0.2,
+            "hit_rate@5": 1.0,
+            "mrr": 1.0
+          },
+          "top5_chunks": [
+            "con_00609",
+            "con_00574",
+            "con_00585",
+            "syn_00329",
+            "con_00583"
+          ],
+          "top5_sections": [
+            "sec_0195",
+            "sec_0181",
+            "sec_0190",
+            "sec_0254",
+            "sec_0013"
+          ]
+        }
+      }
+    }
+  ]
+}

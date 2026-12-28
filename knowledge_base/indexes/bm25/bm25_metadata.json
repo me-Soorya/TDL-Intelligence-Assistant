@@ -1,0 +1,12 @@
+{
+  "index_version": "1.0.0",
+  "indexed_chunks": 6181,
+  "tokenizer": "tdl_aware_v1",
+  "fields": [
+    "content",
+    "identifiers",
+    "section_titles",
+    "code_definitions"
+  ],
+  "index_file": "knowledge_base/indexes/bm25/bm25_index.pkl"
+}
